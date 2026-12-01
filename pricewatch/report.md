@@ -1,12 +1,12 @@
-# Pricewatch – 2026-11-30
+# Pricewatch – 2026-12-01
 
-Kurz ČNB: 1 EUR = 24.410 Kč · Cardmarket guide z 2026-11-29T02:46:47+0100 · POZOR: low/trend jsou napříč jazyky (EN/DE/FR…), ne jen EN
+Kurz ČNB: 1 EUR = 24.360 Kč · Cardmarket guide z 2026-12-01T02:41:16+0100 · POZOR: low/trend jsou napříč jazyky (EN/DE/FR…), ne jen EN
 
 | Produkt | Můj e-shop | CM low (všechny jazyky) | CM trend (všechny jazyky) | CM avg 7d | Rozdíl vs trend |
 |---|---:|---:|---:|---:|---:|
-| Destined Rivals Booster Box (EN) | 8 999 Kč | 4 272 Kč | 6 592 Kč | – | +37 % |
-| 30th Celebration 2-Pack Blister – Eevee (EN) | 749 Kč | 415 Kč | 483 Kč | – | +55 % |
-| 30th Celebration Figure Collection – Mewtwo (EN) | 1 740 Kč | 610 Kč | 1 058 Kč | – | +64 % |
+| Destined Rivals Booster Box (EN) | 8 999 Kč | 4 263 Kč | 6 488 Kč | – | +39 % |
+| 30th Celebration 2-Pack Blister – Eevee (EN) | 749 Kč | 414 Kč | 461 Kč | – | +62 % |
+| 30th Celebration Figure Collection – Mewtwo (EN) | 1 740 Kč | 609 Kč | 1 065 Kč | – | +63 % |
 
 ## Konkurence (jen skladem)
 
