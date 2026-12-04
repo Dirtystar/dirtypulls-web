@@ -1,4 +1,4 @@
-# Pricewatch – 2026-12-03
+# Pricewatch – 2026-12-04
 
 Kurz ČNB: 1 EUR = 24.335 Kč · Cardmarket guide z 2026-12-02T02:40:58+0100 · POZOR: low/trend jsou napříč jazyky (EN/DE/FR…), ne jen EN
 
