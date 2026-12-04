@@ -21,9 +21,12 @@
     "Hanger Booster Pack"
    ],
    "missing": [
-    "oficiální obsah produktů (ETB, Build & Battle Box, blistry: balíčky, promo, příslušenství) – zatím jen PokéGuardian/Coded Yellow, oficiální stránka v tomto běhu nedostupná",
-    "potvrzení počtu karet v balíčku (10 jen podle PokéGuardian) a promo karet v blistrech druhým zdrojem / vydavatelem",
-    "Hanger Booster Pack – PokéGuardian ani Coded Yellow ho neuvádějí, ověřit"
+    "oficiální obsah produktů – tisková zpráva Pokémon (19. 11. 2026) uvádí jen „booster packs, Elite Trainer Boxes and various collections“, bez obsahu; produktová stránka pokemon.com v tomto běhu nedostupná",
+    "ETB: 9 balíčků, promo Riolu (MEP 127), 65 obalů, 40 energií, 6+1 kostek, 2 markery, kód TCG Live – zatím jen Coded Yellow (promo potvrzuje i Bulbapedia), chybí vydavatel",
+    "Build & Battle Box: 40karetní balíček s 1 ze 4 foil promo, 4 balíčky, kód TCG Live – zatím jen Miniature Market, chybí druhý zdroj a vydavatel",
+    "Pokémon Center ETB, Booster Display, Booster Bundle, blistry: obsah a promo karty potvrdit vydavatelem / 2. zdrojem; počet karet v balíčku (10) jen PokéGuardian",
+    "Hanger Booster Pack – žádný z dostupných zdrojů ho neuvádí, ověřit",
+    "pozn.: Wargamer (říjen 2026) uváděl 5. 2., vydavatel potvrdil 6. 2. 2027; prerelease od 23. 1. 2027"
    ],
    "article": null,
    "sources": [
@@ -33,7 +36,9 @@
     "https://www.pokebeach.com/2026/11/flowing-fists-tcg-set-officially-revealed-for-february-full-product-lineup-revealed",
     "https://www.pokeguardian.com/3456480_pokemon-tcg-mega-evolution-flowing-fists-revealed",
     "https://www.codedyellow.com/pokemon-tcg-products-revealed-for-2027/",
-    "https://www.wargamer.com/pokemon-trading-card-game/flowing-fists"
+    "https://www.wargamer.com/pokemon-trading-card-game/flowing-fists",
+    "https://press.pokemon.com/en/releases/MEDIA-ALERT-Z-Mega-Evolution-Pokemon-to-Debut-in-New-Pokemon-Trading-C",
+    "https://www.codedyellow.com/flowing-fists-elite-trainer-box-review/"
    ],
    "full_name": "Mega Evolution—Flowing Fists"
   },
@@ -84,7 +89,7 @@
    ],
    "missing": [
     "počet karet v Booster Packu (14) a v Collector Boosteru (12) a počet balíčků v displejích (30 / 12) zatím jen podle ICv2 a obchodů – Wizards je na produktové stránce neuvádí",
-    "obsah Scene Boxů – Wizards uvádí 6 Borderless Scene karet, ICv2 navíc 6 art karet, 3 Play Boostery a stojánek (zdroje se liší)",
+    "obsah Scene Boxů – ICv2 i Miniature Market shodně: 6 foil Borderless Scene karet, 6 art karet, 3 Booster Packy (14 karet), stojánek; Wizards uvádí jen 6 Borderless Scene karet – chybí potvrzení zbytku vydavatelem",
     "obsah Commander decků (100 karet, 30 nových, 10 tokenů podle ICv2) potvrdit od Wizards",
     "Prerelease Pack uvádí jen ICv2, na stránce Wizards chybí",
     "datum Arcanum Bundlu – dřív se zdroje lišily (9. 4. vs. 30. 4.); stránka Wizards uvádí jen jedno datum setu 9. 4. 2027"
@@ -176,14 +181,16 @@
    "status": "official",
    "products": [],
    "missing": [
-    "obsah Illumineer's Trove, Booster Displaye a Prerelease Kitu (počet balíčků, karet v balíčku, příslušenství)",
-    "potvrzení data 12. 2. přímo od Ravensburgeru / disneylorcana.com (ten zatím uvádí jen Q1 2027; 12. 2. podle ICv2)"
+    "obsah Illumineer's Trove (8 balíčků, 6 kostek a další – jen NerdSnack), Booster Displaye (24 balíčků – NerdSnack, TCGHOBBY) a počtu karet v balíčku (12 – jen TCGHOBBY) potvrdit Ravensburgerem",
+    "obsah Prerelease Kitu – žádný zdroj neuvádí",
+    "potvrzení data 12. 2. (prerelease 5. 2.) přímo od Ravensburgeru / disneylorcana.com – zatím jen ICv2, NerdSnack, TCGHOBBY (oficiální stránka v tomto běhu nedostupná)"
    ],
    "article": null,
    "sources": [
     "https://icv2.com/articles/news/view/63708/disney-lorcana-into-inkdark-hits-preorder",
     "https://www.shonentcg.com/blog/disney-lorcana-into-the-inkdark-set-15-preview",
-    "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements"
+    "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
+    "https://nerdsnack.com/lorcana-into-the-inkdark-release-date/"
    ]
   },
   {
