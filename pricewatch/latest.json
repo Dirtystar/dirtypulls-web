@@ -1,65 +1,67 @@
 {
- "new_alerts": [],
+ "new_alerts": [
+  "30th Celebration 2-Pack Blister – Eevee (EN): CM trend +5.9 % (18.68 → 19.78 €)"
+ ],
  "prev_alerts": [
   "30th Celebration Figure Collection – Mewtwo (EN): Pokeshop má skladem za 1 499 Kč, já 1 740 Kč (-14 %)"
  ],
- "date": "2026-12-04",
- "eur_czk": 24.335,
+ "date": "2026-12-05",
+ "eur_czk": 24.4,
  "rows": [
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "code": "EN-DRI-BB",
    "name": "Destined Rivals Booster Box (EN)",
    "cm_id": 818574,
    "cm_name": "Destined Rivals Booster Box",
    "low_eur": 179.99,
-   "trend_eur": 272.1,
+   "trend_eur": 272.78,
    "avg7_eur": "",
-   "low_czk": 4380,
-   "trend_czk": 6622,
+   "low_czk": 4392,
+   "trend_czk": 6656,
    "my_czk": 8999.0,
-   "diff_vs_trend_pct": 35.9,
+   "diff_vs_trend_pct": 35.2,
    "comp_min_czk": "",
    "comp_min_shop": "",
    "comp_instock_count": 0
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "code": "EN-30TH-2PB",
    "name": "30th Celebration 2-Pack Blister – Eevee (EN)",
    "cm_id": 895556,
    "cm_name": "30th Celebration: Eevee 2-Pack Blister",
-   "low_eur": 16.99,
-   "trend_eur": 18.68,
+   "low_eur": 17,
+   "trend_eur": 19.78,
    "avg7_eur": "",
-   "low_czk": 413,
-   "trend_czk": 455,
+   "low_czk": 415,
+   "trend_czk": 483,
    "my_czk": 749.0,
-   "diff_vs_trend_pct": 64.6,
+   "diff_vs_trend_pct": 55.1,
    "comp_min_czk": "",
    "comp_min_shop": "",
    "comp_instock_count": 0
   },
   {
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "code": "EN-30TH-FIG-B",
    "name": "30th Celebration Figure Collection – Mewtwo (EN)",
    "cm_id": 895575,
    "cm_name": "30th Celebration: Mewtwo Figure Collection",
-   "low_eur": 25,
-   "trend_eur": 44,
+   "low_eur": 42,
+   "trend_eur": 46.12,
    "avg7_eur": "",
-   "low_czk": 608,
-   "trend_czk": 1071,
-   "my_czk": 1740.0,
-   "diff_vs_trend_pct": 62.5,
-   "comp_min_czk": 1499.0,
-   "comp_min_shop": "Pokeshop",
-   "comp_instock_count": 1
+   "low_czk": 1025,
+   "trend_czk": 1125,
+   "my_czk": "",
+   "diff_vs_trend_pct": "",
+   "comp_min_czk": "",
+   "comp_min_shop": "",
+   "comp_instock_count": 0
   }
  ],
  "alerts": [
-  "30th Celebration Figure Collection – Mewtwo (EN): Pokeshop má skladem za 1 499 Kč, já 1 740 Kč (-14 %)"
+  "30th Celebration 2-Pack Blister – Eevee (EN): CM trend +5.9 % (18.68 → 19.78 €)"
  ],
  "competitors": {
   "EN-DRI-BB": [],
@@ -75,8 +77,8 @@
    {
     "shop": "Pokeshop",
     "url": "https://www.pokeshop.cz/pokemon-tcg--30th-celebration-figure-collection-mewtwo/",
-    "price": 1499.0,
-    "availability": "InStock"
+    "price": null,
+    "availability": null
    }
   ]
  },

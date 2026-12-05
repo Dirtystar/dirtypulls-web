@@ -1,12 +1,12 @@
-# Pricewatch – 2026-12-04
+# Pricewatch – 2026-12-05
 
-Kurz ČNB: 1 EUR = 24.335 Kč · Cardmarket guide z 2026-12-02T02:40:58+0100 · POZOR: low/trend jsou napříč jazyky (EN/DE/FR…), ne jen EN
+Kurz ČNB: 1 EUR = 24.400 Kč · Cardmarket guide z 2026-12-05T00:53:12+0100 · POZOR: low/trend jsou napříč jazyky (EN/DE/FR…), ne jen EN
 
 | Produkt | Můj e-shop | CM low (všechny jazyky) | CM trend (všechny jazyky) | CM avg 7d | Rozdíl vs trend |
 |---|---:|---:|---:|---:|---:|
-| Destined Rivals Booster Box (EN) | 8 999 Kč | 4 380 Kč | 6 622 Kč | – | +36 % |
-| 30th Celebration 2-Pack Blister – Eevee (EN) | 749 Kč | 413 Kč | 455 Kč | – | +65 % |
-| 30th Celebration Figure Collection – Mewtwo (EN) | 1 740 Kč | 608 Kč | 1 071 Kč | – | +62 % |
+| Destined Rivals Booster Box (EN) | 8 999 Kč | 4 392 Kč | 6 656 Kč | – | +35 % |
+| 30th Celebration 2-Pack Blister – Eevee (EN) | 749 Kč | 415 Kč | 483 Kč | – | +55 % |
+| 30th Celebration Figure Collection – Mewtwo (EN) | – | 1 025 Kč | 1 125 Kč | – | – |
 
 ## Konkurence (jen skladem)
 
@@ -17,8 +17,8 @@ Kurz ČNB: 1 EUR = 24.335 Kč · Cardmarket guide z 2026-12-02T02:40:58+0100 · 
 - Cardstore: 649 Kč – ✖ OutOfStock – https://www.cardstore.cz/pokemon-tcg--30th-celebration-2-pack-blister/
 
 **30th Celebration Figure Collection – Mewtwo (EN)**
-- Pokeshop: 1 499 Kč – ✅ skladem – https://www.pokeshop.cz/pokemon-tcg--30th-celebration-figure-collection-mewtwo/
+- nic nenalezeno
 
 
 ## Upozornění
-- 30th Celebration Figure Collection – Mewtwo (EN): Pokeshop má skladem za 1 499 Kč, já 1 740 Kč (-14 %)
+- 30th Celebration 2-Pack Blister – Eevee (EN): CM trend +5.9 % (18.68 → 19.78 €)
