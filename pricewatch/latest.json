@@ -1,32 +1,30 @@
 {
- "new_alerts": [
+ "new_alerts": [],
+ "prev_alerts": [
   "30th Celebration 2-Pack Blister – Eevee (EN): CM trend +5.9 % (18.68 → 19.78 €)"
  ],
- "prev_alerts": [
-  "30th Celebration Figure Collection – Mewtwo (EN): Pokeshop má skladem za 1 499 Kč, já 1 740 Kč (-14 %)"
- ],
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "eur_czk": 24.4,
  "rows": [
   {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "code": "EN-DRI-BB",
    "name": "Destined Rivals Booster Box (EN)",
    "cm_id": 818574,
    "cm_name": "Destined Rivals Booster Box",
-   "low_eur": 179.99,
-   "trend_eur": 272.78,
+   "low_eur": 175,
+   "trend_eur": 278.23,
    "avg7_eur": "",
-   "low_czk": 4392,
-   "trend_czk": 6656,
+   "low_czk": 4270,
+   "trend_czk": 6789,
    "my_czk": 8999.0,
-   "diff_vs_trend_pct": 35.2,
+   "diff_vs_trend_pct": 32.6,
    "comp_min_czk": "",
    "comp_min_shop": "",
    "comp_instock_count": 0
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "code": "EN-30TH-2PB",
    "name": "30th Celebration 2-Pack Blister – Eevee (EN)",
    "cm_id": 895556,
@@ -43,26 +41,24 @@
    "comp_instock_count": 0
   },
   {
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "code": "EN-30TH-FIG-B",
    "name": "30th Celebration Figure Collection – Mewtwo (EN)",
    "cm_id": 895575,
    "cm_name": "30th Celebration: Mewtwo Figure Collection",
-   "low_eur": 42,
-   "trend_eur": 46.12,
+   "low_eur": 44.8,
+   "trend_eur": 46.76,
    "avg7_eur": "",
-   "low_czk": 1025,
-   "trend_czk": 1125,
-   "my_czk": "",
-   "diff_vs_trend_pct": "",
+   "low_czk": 1093,
+   "trend_czk": 1141,
+   "my_czk": 1740.0,
+   "diff_vs_trend_pct": 52.5,
    "comp_min_czk": "",
    "comp_min_shop": "",
    "comp_instock_count": 0
   }
  ],
- "alerts": [
-  "30th Celebration 2-Pack Blister – Eevee (EN): CM trend +5.9 % (18.68 → 19.78 €)"
- ],
+ "alerts": [],
  "competitors": {
   "EN-DRI-BB": [],
   "EN-30TH-2PB": [
@@ -77,8 +73,8 @@
    {
     "shop": "Pokeshop",
     "url": "https://www.pokeshop.cz/pokemon-tcg--30th-celebration-figure-collection-mewtwo/",
-    "price": null,
-    "availability": null
+    "price": 1149.0,
+    "availability": "OutOfStock"
    }
   ]
  },
