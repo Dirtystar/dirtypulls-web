@@ -1,56 +1,56 @@
 {
  "new_alerts": [],
  "prev_alerts": [],
- "date": "2026-12-07",
- "eur_czk": 24.39,
+ "date": "2026-12-08",
+ "eur_czk": 24.485,
  "rows": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "code": "EN-DRI-BB",
    "name": "Destined Rivals Booster Box (EN)",
    "cm_id": 818574,
    "cm_name": "Destined Rivals Booster Box",
-   "low_eur": 175,
-   "trend_eur": 274.44,
+   "low_eur": 179.99,
+   "trend_eur": 282.35,
    "avg7_eur": "",
-   "low_czk": 4268,
-   "trend_czk": 6694,
-   "my_czk": "",
-   "diff_vs_trend_pct": "",
+   "low_czk": 4407,
+   "trend_czk": 6913,
+   "my_czk": 8999.0,
+   "diff_vs_trend_pct": 30.2,
    "comp_min_czk": "",
    "comp_min_shop": "",
    "comp_instock_count": 0
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "code": "EN-30TH-2PB",
    "name": "30th Celebration 2-Pack Blister – Eevee (EN)",
    "cm_id": 895556,
    "cm_name": "30th Celebration: Eevee 2-Pack Blister",
    "low_eur": 17,
-   "trend_eur": 19.91,
+   "trend_eur": 20.1,
    "avg7_eur": "",
-   "low_czk": 415,
-   "trend_czk": 486,
-   "my_czk": "",
-   "diff_vs_trend_pct": "",
+   "low_czk": 416,
+   "trend_czk": 492,
+   "my_czk": 749.0,
+   "diff_vs_trend_pct": 52.2,
    "comp_min_czk": "",
    "comp_min_shop": "",
    "comp_instock_count": 0
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "code": "EN-30TH-FIG-B",
    "name": "30th Celebration Figure Collection – Mewtwo (EN)",
    "cm_id": 895575,
    "cm_name": "30th Celebration: Mewtwo Figure Collection",
-   "low_eur": 3,
-   "trend_eur": 46.54,
+   "low_eur": 19,
+   "trend_eur": 46.83,
    "avg7_eur": "",
-   "low_czk": 73,
-   "trend_czk": 1135,
-   "my_czk": "",
-   "diff_vs_trend_pct": "",
+   "low_czk": 465,
+   "trend_czk": 1147,
+   "my_czk": 1740.0,
+   "diff_vs_trend_pct": 51.7,
    "comp_min_czk": "",
    "comp_min_shop": "",
    "comp_instock_count": 0
@@ -59,8 +59,22 @@
  "alerts": [],
  "competitors": {
   "EN-DRI-BB": [],
-  "EN-30TH-2PB": [],
-  "EN-30TH-FIG-B": []
+  "EN-30TH-2PB": [
+   {
+    "shop": "Cardstore",
+    "url": "https://www.cardstore.cz/pokemon-tcg--30th-celebration-2-pack-blister/",
+    "price": 649.0,
+    "availability": "OutOfStock"
+   }
+  ],
+  "EN-30TH-FIG-B": [
+   {
+    "shop": "Pokeshop",
+    "url": "https://www.pokeshop.cz/pokemon-tcg--30th-celebration-figure-collection-mewtwo/",
+    "price": 1149.0,
+    "availability": "OutOfStock"
+   }
+  ]
  },
  "unresolved": []
 }
