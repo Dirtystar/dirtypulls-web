@@ -1,7 +1,7 @@
 {
  "_info": "Zdroj pravdy pro Kalendář novinek (článek Shoptet id 11, /radce/kalendar-novinek-2027/). status: official = datum potvrdil vydavatel + aspoň 2 nezávislé zdroje; unofficial = únik/neshoda zdrojů; window = jen období. article = id článku o releasu v Shoptetu (null = zatím nevyšel). render.py z toho kreslí kalendar-novinek-<year>.png.",
  "year": 2027,
- "updated": "2026-12-01",
+ "updated": "2026-12-11",
  "shoptet_calendar_article_id": 11,
  "events": [
   {
@@ -17,16 +17,19 @@
     "Booster Bundle (6 balíčků)",
     "Build & Battle Box",
     "3-Booster Blister (promo Wimpod)",
-    "1-Booster Blister (promo Tynamo)",
-    "Hanger Booster Pack"
+    "Checklane Blister (1 balíček, promo Tynamo, mince)",
+    "Premium Checklane Blister (Bastiodon / Primarina)",
+    "Sleeved Booster Pack (10 karet)"
    ],
    "missing": [
-    "oficiální obsah produktů – tisková zpráva Pokémon (19. 11. 2026) uvádí jen „booster packs, Elite Trainer Boxes and various collections“, bez obsahu; produktová stránka pokemon.com v tomto běhu nedostupná",
-    "ETB: 9 balíčků, promo Riolu (MEP 127), 65 obalů, 40 energií, 6+1 kostek, 2 markery, kód TCG Live – zatím jen Coded Yellow (promo potvrzuje i Bulbapedia), chybí vydavatel",
-    "Build & Battle Box: 40karetní balíček s 1 ze 4 foil promo, 4 balíčky, kód TCG Live – zatím jen Miniature Market, chybí druhý zdroj a vydavatel",
-    "Pokémon Center ETB, Booster Display, Booster Bundle, blistry: obsah a promo karty potvrdit vydavatelem / 2. zdrojem; počet karet v balíčku (10) jen PokéGuardian",
-    "Hanger Booster Pack – žádný z dostupných zdrojů ho neuvádí, ověřit",
-    "pozn.: Wargamer (říjen 2026) uváděl 5. 2., vydavatel potvrdil 6. 2. 2027; prerelease od 23. 1. 2027"
+    "oficiální obsah produktů – vydavatel (press.pokemon.com, stav 10. 12. 2026) uvádí jen datum 6. 2. 2027; produktová stránka pokemon.com v tomto běhu nedostupná",
+    "ETB: 9 balíčků, full-art foil promo Riolu, 65 obalů, 40 energií, příručka, 6 kostek + kostka na hod mincí, mince, box s 6 rozdělovači, kód TCG Live – shodně GameStop, Miniature Market, ToyWiz, Coded Yellow; chybí vydavatel",
+    "Build & Battle Box: 40karetní balíček s 1 ze 4 foil promo + 4 balíčky – GameStop a Miniature Market; chybí vydavatel",
+    "Booster Display 36 (GameStop, ToyWiz), Booster Bundle 6 (GameStop, Trackalacker), Sleeved Booster 10 karet (GameStop, PokéGuardian), 3-Booster Blister promo Wimpod (Bill's Archive, Trackalacker) – chybí vydavatel",
+    "Pokémon Center ETB: „o 2 balíčky víc než běžné ETB“ jen Trackalacker – chybí 2. zdroj a vydavatel",
+    "Premium/Target Checklane Blistery: obsah jen popisně (Bill's Archive, Trackalacker)",
+    "Hanger Booster Pack – žádný zdroj ho neuvádí, odstraněn ze seznamu (11. 12. 2026)",
+    "pozn.: Wargamer (říjen 2026) a ToyWiz uvádějí 5. 2., vydavatel potvrdil 6. 2. 2027; prerelease od 23. 1. 2027"
    ],
    "article": null,
    "sources": [
@@ -38,7 +41,12 @@
     "https://www.codedyellow.com/pokemon-tcg-products-revealed-for-2027/",
     "https://www.wargamer.com/pokemon-trading-card-game/flowing-fists",
     "https://press.pokemon.com/en/releases/MEDIA-ALERT-Z-Mega-Evolution-Pokemon-to-Debut-in-New-Pokemon-Trading-C",
-    "https://www.codedyellow.com/flowing-fists-elite-trainer-box-review/"
+    "https://www.codedyellow.com/flowing-fists-elite-trainer-box-review/",
+    "https://press.pokemon.com/en/Pokemon-TCG-Mega-EvolutionFlowing-Fists",
+    "https://www.gamestop.com/toys-games/trading-cards/products/pokemon-trading-card-game-mega-evolution-flowing-fists-elite-trainer-box/20040156.html",
+    "https://www.miniaturemarket.com/Pokemon-TCG-Flowing-Fists-Elite-Trainer-Box-Preorder/PKU10739",
+    "https://billsarchive.com/flowing-fists.html",
+    "https://www.trackalacker.com/articles/news/pokemon-flowing-fists-release-date-prices-chase-cards"
    ],
    "full_name": "Mega Evolution—Flowing Fists"
   },
@@ -88,11 +96,11 @@
     "Collector's Edition Commander Deck"
    ],
    "missing": [
-    "počet karet v Booster Packu (14) a v Collector Boosteru (12) a počet balíčků v displejích (30 / 12) zatím jen podle ICv2 a obchodů – Wizards je na produktové stránce neuvádí",
-    "obsah Scene Boxů – ICv2 i Miniature Market shodně: 6 foil Borderless Scene karet, 6 art karet, 3 Booster Packy (14 karet), stojánek; Wizards uvádí jen 6 Borderless Scene karet – chybí potvrzení zbytku vydavatelem",
+    "počet karet v Booster Packu (14) a v Collector Boosteru (12) a počet balíčků v displejích (30 / 12) – ICv2, Gamertag Mythras (cituje WPN) a obchody; Wizards je na produktové stránce neuvádí",
+    "obsah Scene Boxů – ICv2, Miniature Market a Gamertag Mythras shodně: 6 foil Borderless Scene karet, 6 art karet, 3 Booster Packy, stojánek; Wizards uvádí jen 6 Borderless Scene karet",
     "obsah Commander decků (100 karet, 30 nových, 10 tokenů podle ICv2) potvrdit od Wizards",
-    "Prerelease Pack uvádí jen ICv2, na stránce Wizards chybí",
-    "datum Arcanum Bundlu – dřív se zdroje lišily (9. 4. vs. 30. 4.); stránka Wizards uvádí jen jedno datum setu 9. 4. 2027"
+    "Prerelease Pack (6 BP, foil rare/mythic, spindown) uvádí ICv2 a Gamertag Mythras, na stránce Wizards chybí",
+    "datum Arcanum Bundlu – Gamertag Mythras a Playgroup uvádějí 30. 4. 2027, stránka Wizards datum Arcanum Bundlu neuvádí (jen 9. 4. pro set)"
    ],
    "article": null,
    "sources": [
@@ -101,7 +109,8 @@
     "https://mtgrocks.com/mtg-marvel-darkhold-destiny/",
     "https://icv2.com/articles/news/view/63731/magic-the-gathering-2027-product-release-calendar",
     "https://turnzerohq.com/sets/2027-sets",
-    "https://icv2.com/articles/news/view/63594/"
+    "https://icv2.com/articles/news/view/63594/",
+    "https://gamertagmythras.com/blog/magic-the-gathering/mtg-marvel-darkhold-destiny-release-date-products"
    ]
   },
   {
@@ -179,18 +188,29 @@
    "date": "2027-02-12",
    "label": "12. 2.",
    "status": "official",
-   "products": [],
+   "products": [
+    "Booster Pack (12 karet)",
+    "Booster Display (24 balíčků)",
+    "Collector Booster (12 foil karet, rarita Illustrious)",
+    "Collector Booster Display",
+    "Illumineer's Trove (8 balíčků, 6 kostek, úložný box…)",
+    "Prerelease Kit"
+   ],
    "missing": [
-    "obsah Illumineer's Trove (8 balíčků, 6 kostek a další – jen NerdSnack), Booster Displaye (24 balíčků – NerdSnack, TCGHOBBY) a počtu karet v balíčku (12 – jen TCGHOBBY) potvrdit Ravensburgerem",
-    "obsah Prerelease Kitu – žádný zdroj neuvádí",
-    "potvrzení data 12. 2. (prerelease 5. 2.) přímo od Ravensburgeru / disneylorcana.com – zatím jen ICv2, NerdSnack, TCGHOBBY (oficiální stránka v tomto běhu nedostupná)"
+    "Collector Booster: 12 foil karet, Illustrious jen v něm, 23 číslovaných kusů každé – oficiálně (D23 tisková zpráva, disneylorcana.com); počet Collector Boosterů v displeji (12) jen Monster Card Corner",
+    "Booster Pack 12 karet a Display 24 balíčků – jen obchody (Monster Card Corner, TCGHOBBY, Otakura, NerdSnack), chybí Ravensburger",
+    "Illumineer's Trove: 8 balíčků, 6 kostek, úložný box – NerdSnack a Monster Card Corner, chybí Ravensburger a úplný výčet",
+    "obsah Prerelease Kitu – žádný zdroj neuvádí"
    ],
    "article": null,
    "sources": [
     "https://icv2.com/articles/news/view/63708/disney-lorcana-into-inkdark-hits-preorder",
     "https://www.shonentcg.com/blog/disney-lorcana-into-the-inkdark-set-15-preview",
     "https://www.disneylorcana.com/en-US/news/2026/08/d23-announcements",
-    "https://nerdsnack.com/lorcana-into-the-inkdark-release-date/"
+    "https://nerdsnack.com/lorcana-into-the-inkdark-release-date/",
+    "https://disneylorcana.com/en/product/into-the-inkdark/",
+    "https://monstercardcorner.co.uk/blogs/news/into-the-inkdark-set-guide",
+    "https://otakura.com/en/blogs/la-tana-del-nerd/lorcana-into-the-inkdark-release-date"
    ]
   },
   {
