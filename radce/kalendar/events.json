@@ -1,7 +1,7 @@
 {
  "_info": "Zdroj pravdy pro Kalendář novinek (článek Shoptet id 11, /radce/kalendar-novinek-2027/). status: official = datum potvrdil vydavatel + aspoň 2 nezávislé zdroje; unofficial = únik/neshoda zdrojů; window = jen období. article = id článku o releasu v Shoptetu (null = zatím nevyšel). render.py z toho kreslí kalendar-novinek-<year>.png.",
  "year": 2027,
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "shoptet_calendar_article_id": 11,
  "events": [
   {
@@ -141,11 +141,15 @@
    "missing": [
     "oficiální konkrétní datum / téma",
     "seznam produktů",
-    "obsah produktů"
+    "obsah produktů",
+    "Wizards 8. 12. 2026 potvrdili set Universes Beyond Star Wars na rok 2027 (teaser „The Journey Begins“; Draftsim, MTG Rocks, KeenGamer), název a slot (6. 8. nebo 19. 11.) zatím neoznámen – Draftsim tipuje srpen, MTG Rocks listopad"
    ],
    "article": null,
    "sources": [
-    "https://icv2.com/articles/news/view/63731/magic-the-gathering-2027-product-release-calendar"
+    "https://icv2.com/articles/news/view/63731/magic-the-gathering-2027-product-release-calendar",
+    "https://draftsim.com/mtg-star-wars-announcement/",
+    "https://mtgrocks.com/mtg-star-wars-announcement/",
+    "https://www.keengamer.com/articles/news/magic-the-gathering-reveals-massive-star-wars-collaboration/"
    ]
   },
   {
@@ -175,11 +179,15 @@
    "missing": [
     "oficiální konkrétní datum / téma",
     "seznam produktů",
-    "obsah produktů"
+    "obsah produktů",
+    "Wizards 8. 12. 2026 potvrdili set Universes Beyond Star Wars na rok 2027 (teaser „The Journey Begins“; Draftsim, MTG Rocks, KeenGamer), název a slot (6. 8. nebo 19. 11.) zatím neoznámen – Draftsim tipuje srpen, MTG Rocks listopad"
    ],
    "article": null,
    "sources": [
-    "https://icv2.com/articles/news/view/63731/magic-the-gathering-2027-product-release-calendar"
+    "https://icv2.com/articles/news/view/63731/magic-the-gathering-2027-product-release-calendar",
+    "https://draftsim.com/mtg-star-wars-announcement/",
+    "https://mtgrocks.com/mtg-star-wars-announcement/",
+    "https://www.keengamer.com/articles/news/magic-the-gathering-reveals-massive-star-wars-collaboration/"
    ]
   },
   {
