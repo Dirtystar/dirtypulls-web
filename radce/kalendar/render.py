@@ -10,9 +10,9 @@ cfg = json.loads((HERE / "events.json").read_text())
 Y = cfg["year"]
 X0, MW = 230.0, 109.1667          # levý okraj osy, šířka měsíce
 
-GAMES = [("pokemon", "Pokémon", "#FFCB3D", [255, 340]),
-         ("magic", "Magic", "#7C5CFF", [430, 515]),
-         ("lorcana", "Lorcana", "#22D3C5", [605, 690])]
+GAMES = [("pokemon", "Pokémon", "#FFCB3D", [235, 315, 395, 475]),
+         ("magic", "Magic", "#7C5CFF", [565, 645]),
+         ("lorcana", "Lorcana", "#22D3C5", [735])]
 MONTHS = ["led", "úno", "bře", "dub", "kvě", "čvn", "čvc", "srp", "zář", "říj", "lis", "pro"]
 
 
