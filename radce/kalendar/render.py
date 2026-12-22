@@ -10,9 +10,9 @@ cfg = json.loads((HERE / "events.json").read_text())
 Y = cfg["year"]
 X0, MW = 230.0, 109.1667          # levý okraj osy, šířka měsíce
 
-GAMES = [("pokemon", "Pokémon", "#FFCB3D", [235, 315, 395, 475]),
-         ("magic", "Magic", "#7C5CFF", [565, 645]),
-         ("lorcana", "Lorcana", "#22D3C5", [735])]
+GAMES = [("pokemon", "Pokémon", "#FFCB3D", [216, 286, 356, 426, 496]),
+         ("magic", "Magic", "#7C5CFF", [576, 648]),
+         ("lorcana", "Lorcana", "#22D3C5", [724])]
 MONTHS = ["led", "úno", "bře", "dub", "kvě", "čvn", "čvc", "srp", "zář", "říj", "lis", "pro"]
 
 
@@ -45,7 +45,7 @@ css += """
 .m{position:absolute;top:190px;font-size:18px;font-weight:800;color:#8d8a99;text-transform:uppercase;letter-spacing:2px;text-align:center;width:109px}
 .v{position:absolute;top:220px;bottom:90px;width:1px;background:#2A2A35}
 .lab{position:absolute;left:60px;font-family:Anton;font-size:34px;text-transform:uppercase}
-.ev{position:absolute;padding:12px 14px;border-radius:14px;background:#1E1E27;border:2px solid;min-width:150px;white-space:nowrap}
+.ev{position:absolute;padding:9px 14px;border-radius:14px;background:#1E1E27;border:2px solid;min-width:150px;white-space:nowrap}
 .ev b{display:block;font-size:20px;line-height:1.15}.ev span{display:block;font-size:15px;color:#bdb8ad;margin-top:4px}
 .ev.unofficial,.ev.window{border-style:dashed}
 .leg{position:absolute;left:60px;bottom:28px;font-size:16px;color:#bdb8ad}
@@ -63,7 +63,17 @@ for key, lab, col, lanes in GAMES:
     h.append(f"<div class=lab style='top:{lanes[0] + 10}px;color:{col}'>{lab}</div>")
     ends = [-1e9] * len(lanes)
     evs = sorted([e for e in cfg["events"] if e["game"] == key and e["date"].startswith(str(Y))], key=lambda e: e["date"])
+    grouped = {}  # události stejné hry ve stejný den -> jedna karta
     for e in evs:
+        n = e.get("short", e["name"])
+        if e["date"] in grouped:
+            g = grouped[e["date"]]
+            g["name"] += " + " + n
+            if e["status"] != "official":
+                g["status"] = e["status"]
+        else:
+            grouped[e["date"]] = dict(e, name=n)
+    for e in grouped.values():
         x = max(xpos(e["date"]), X0 + 10)
         box = max(150, 30 + 11 * max(len(e["name"]), len(e["label"]) * 0.8))  # odhad šířky karty
         x = min(x, 1600 - 40 - box)

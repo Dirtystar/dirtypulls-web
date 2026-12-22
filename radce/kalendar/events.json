@@ -1,7 +1,7 @@
 {
- "_info": "Zdroj pravdy pro Kalendář novinek (článek Shoptet id 11, /radce/kalendar-novinek-2027/). status: official = datum potvrdil vydavatel + aspoň 2 nezávislé zdroje; unofficial = únik/neshoda zdrojů; window = jen období. article = id článku o releasu v Shoptetu (null = zatím nevyšel). render.py z toho kreslí kalendar-novinek-<year>.png.",
+ "_info": "Zdroj pravdy pro Kalendář novinek (článek Shoptet id 11, /radce/kalendar-novinek-2027/). status: official = datum potvrdil vydavatel + aspoň 2 nezávislé zdroje; unofficial = únik/neshoda zdrojů; window = jen období. article = id článku o releasu v Shoptetu (null = zatím nevyšel). render.py z toho kreslí kalendar-novinek-<year>.png. short = volitelný kratší název do obrázku; události stejné hry ve stejný den render.py spojí do jedné karty.",
  "year": 2027,
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "shoptet_calendar_article_id": 11,
  "events": [
   {
@@ -16,7 +16,8 @@
    "missing": [
     "potvrzení vydavatele: produktovou stránku pokemon.com se v běhu 18. 12. 2026 nepodařilo otevřít, datum 15. 1. z ní cituje jen TCGinvest",
     "počet archů samolepek: ICv2 uvádí 1 arch na ozdobení, TCGinvest 3",
-    "pozn.: starší zprávy (Cards2Go TCG, 14. 11. 2026) uváděly 27. 1."
+    "pozn.: starší zprávy (Cards2Go TCG, 14. 11. 2026) uváděly 27. 1.",
+    "pozn. 22. 12. 2026: GameRant (3. 10.) a EVORETRO (8. 11.) uvádějí 5 archů samolepek celkem (2 To/From + ozdobné), RubyGator počet neuvádí; datum 15. 1. potvrzují EVORETRO a RubyGator, GameRant a ScreenRant (13. 11.) ještě 27. 1."
    ],
    "article": null,
    "sources": [
@@ -37,14 +38,16 @@
    ],
    "missing": [
     "potvrzení vydavatele: produktovou stránku pokemon.com se v běhu 18. 12. 2026 nepodařilo otevřít, odkazuje na ni PokemonBlog (17. 12. 2026)",
-    "ze kterého setu jsou 3 balíčky – nepotvrzeno (CBR podle Cards2Go TCG: Delta Reign)"
+    "ze kterého setu jsou 3 balíčky – nepotvrzeno (CBR podle Cards2Go TCG: Delta Reign)",
+    "promo Pikachu pochází ze setu Ascended Heroes (ScreenRant 13. 11. a 22. 11. 2026, RubyGator 17. 11. 2026); zatím bez potvrzení vydavatele"
    ],
    "article": null,
    "sources": [
     "https://icv2.com/articles/news/view/64116/pokemon-tcg-2027-product-release-calendar",
     "https://pokemonblog.com/2026/12/17/pokemon-tcg-pokemon-day-2027-collection-launches-jan-29-with-pikachu-promo/",
     "https://totalcards.net/blogs/pokemon/pokemon-tcg-pokemon-day-2027-collection-revealed"
-   ]
+   ],
+   "short": "Pokémon Day 2027"
   },
   {
    "game": "pokemon",
@@ -112,6 +115,71 @@
     "https://icv2.com/articles/news/view/63760/new-pokemon-tcg-premium-tournament-collection-inbound",
     "https://www.pokebeach.com/2026/10/mega-rayquaza-ex-premium-tournament-collection-revealed-features-dragon-shield-products-instead-of-ultra-pro",
     "https://www.miniaturemarket.com/Pokemon-TCG-Mega-Rayquaza-ex-Premium-Tournament-Collection-Preorder/PKU10688"
+   ],
+   "short": "Mega Rayquaza ex PTC"
+  },
+  {
+   "game": "pokemon",
+   "name": "Wonderful Waters Mini Tins",
+   "date": "2027-01-29",
+   "label": "29. 1.",
+   "status": "unofficial",
+   "products": [
+    "Wonderful Waters Mini Tin ×5 motivů (2 balíčky, arch samolepek, art karta – 5 art karet tvoří jeden obraz, kód TCG Live)"
+   ],
+   "missing": [
+    "potvrzení vydavatele: produktová stránka pokemon.com existuje (product-gallery/wonderful-waters-mini-tin), ale v běhu 22. 12. 2026 se ji nepodařilo otevřít",
+    "ze kterých setů jsou balíčky – žádný zdroj neuvádí",
+    "PokeGuardian (16. 11. 2026) označuje datum 29. 1. jako zatím nepotvrzené (čeká na sell sheety)"
+   ],
+   "article": null,
+   "sources": [
+    "https://www.pokeguardian.com/3450977_wonderful-waters-mini-tin-collection-revealed",
+    "https://totalcards.net/blogs/pokemon/pokemon-tcg-wonderful-waters-mini-tin-collection-revealed",
+    "https://pokezentrum.de/pokemon-karten-news/pokemon-wonderful-waters-mini-tin-box-enthuellt/",
+    "https://rubygator.nl/en/blogs/news/pokemon-tcg-january-2027"
+   ],
+   "short": "Wonderful Waters Tins"
+  },
+  {
+   "game": "pokemon",
+   "name": "Heroic Charge Tins",
+   "date": "2027-02-12",
+   "label": "12. 2.",
+   "status": "unofficial",
+   "products": [
+    "Heroic Charge Tin ×3 (Pikachu ex, Eevee ex, Mega Rayquaza ex; foil promo + 4 balíčky)"
+   ],
+   "missing": [
+    "potvrzení vydavatele – žádný zdroj necituje pokemon.com",
+    "4 balíčky: Pokezentrum a Coded Yellow; kód TCG Live jen Coded Yellow; ze kterých setů jsou balíčky – neuvedeno",
+    "PokeGuardian (2. 12. 2026) má datum 12. 2. jen z obchodních listingů a označuje ho jako nepotvrzené"
+   ],
+   "article": null,
+   "sources": [
+    "https://www.pokeguardian.com/3474913_heroic-charge-tin-revealed",
+    "https://pokezentrum.de/pokemon-karten-news/pokemon-heroic-charge-tin-box-erscheint-im-februar-2027/",
+    "https://www.codedyellow.com/pokemon-heroic-charge-tins-review/"
+   ]
+  },
+  {
+   "game": "pokemon",
+   "name": "Mega Lucario Z ex Premium Collection",
+   "date": "2027-03-06",
+   "label": "6. 3.",
+   "status": "unofficial",
+   "products": [
+    "Premium Collection (8 balíčků, foil promo Mega Lucario Z ex, oversize lentikulární promo, samolepka)"
+   ],
+   "missing": [
+    "potvrzení vydavatele – zdroje (PokeGuardian 17. 12. 2026, Joseph Writer Anderson 17. 12. 2026) necitují pokemon.com",
+    "ze kterých setů je 8 balíčků – neuvedeno (JWA: „z Mega Evolution setů“)",
+    "kód TCG Live: PokeGuardian ho zmiňuje v úvodu, ale ne v seznamu obsahu"
+   ],
+   "article": null,
+   "sources": [
+    "https://www.pokeguardian.com/3495201_mega-lucario-z-ex-premium-collection-revealed",
+    "https://www.josephwriteranderson.com/blog/4-pokmon-tcg-releases-confirmed-for-2027-wonderful-waters-mini-tins-mega-lucario-z-ex-premium-collection-and-more"
    ]
   },
   {
@@ -328,7 +396,7 @@
   }
  ],
  "watch": [
-  "Pokémon Heroic Charge Tins (Pikachu ex, Eevee ex, Mega Rayquaza ex), 12. 2. 2027: zatím jen PokeBeach (2. 12. 2026) a weby, které z něj čerpají; PokéGuardian a 401 Games se nepodařilo otevřít, cena se liší (26,99 / 21,99 USD). Do kalendáře až s nezávislým druhým zdrojem.",
+  "Pokémon Mega Evolution Stacking Tins a Delta Reign / Flowing Fists Enhanced 2-Pack Blister, 6. 3. 2027: zatím jen Joseph Writer Anderson (17. 12. 2026). Do kalendáře až s nezávislým druhým zdrojem.",
   "Pokémon v Japonsku: Magma Heartbeat, Lightning Impact, Aurora Ripples údajně 21. 5. 2027 (PokeBeach, ScreenRant) – anglická vydání neoznámena, do kalendáře nepatří."
  ]
 }
