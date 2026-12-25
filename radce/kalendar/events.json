@@ -1,7 +1,7 @@
 {
  "_info": "Zdroj pravdy pro Kalendář novinek (článek Shoptet id 11, /radce/kalendar-novinek-2027/). status: official = datum potvrdil vydavatel + aspoň 2 nezávislé zdroje; unofficial = únik/neshoda zdrojů; window = jen období. article = id článku o releasu v Shoptetu (null = zatím nevyšel). render.py z toho kreslí kalendar-novinek-<year>.png. short = volitelný kratší název do obrázku; události stejné hry ve stejný den render.py spojí do jedné karty.",
  "year": 2027,
- "updated": "2026-12-22",
+ "updated": "2026-12-25",
  "shoptet_calendar_article_id": 11,
  "events": [
   {
@@ -181,6 +181,30 @@
     "https://www.pokeguardian.com/3495201_mega-lucario-z-ex-premium-collection-revealed",
     "https://www.josephwriteranderson.com/blog/4-pokmon-tcg-releases-confirmed-for-2027-wonderful-waters-mini-tins-mega-lucario-z-ex-premium-collection-and-more"
    ]
+  },
+  {
+   "game": "pokemon",
+   "name": "Mega Evolution Stacking Tins",
+   "date": "2027-03-06",
+   "label": "6. 3.",
+   "status": "unofficial",
+   "products": [
+    "Mega Evolution Stacking Tin ×3 (Mega Gengar, Mega Lucario, Mega Diancie; 3 balíčky, 2 archy samolepek)"
+   ],
+   "missing": [
+    "potvrzení vydavatele – Cards Realm (23. 12. 2026) a Pokeled (22. 12. 2026) výslovně píší, že The Pokémon Company produkt, datum ani cenu zatím nepotvrdila; datum 6. 3. pochází z PokeBeach (17. 12. 2026) a ICv2 (22. 12. 2026)",
+    "ze kterých setů jsou balíčky – žádný zdroj neuvádí",
+    "promo karta ani kód TCG Live se v obsahu podle zdrojů neuvádí"
+   ],
+   "article": null,
+   "sources": [
+    "https://screenrant.com/pokemon-tcg-mega-evolutions-stacking-tins-march-2027/",
+    "https://pokemon.cardsrealm.com/en-us/articles/pokemon-mega-evolution-stacking-tins-reportedly-coming-to-the-us-in-march-2027",
+    "https://darkdex.app/blog/pokemon-mega-evolution-stacking-tins-2027-release-date",
+    "https://pokeled.com/en/blogs/pokemon/stacking-tins-mega-evolution-2027",
+    "https://totalcards.net/blogs/pokemon/pokemon-tcg-mega-evolution-stacking-tins-revealed-mega-gengar-lucario-and-diancie"
+   ],
+   "short": "Stacking Tins"
   },
   {
    "game": "magic",
@@ -396,7 +420,7 @@
   }
  ],
  "watch": [
-  "Pokémon Mega Evolution Stacking Tins a Delta Reign / Flowing Fists Enhanced 2-Pack Blister, 6. 3. 2027: zatím jen Joseph Writer Anderson (17. 12. 2026). Do kalendáře až s nezávislým druhým zdrojem.",
+  "Pokémon Delta Reign / Flowing Fists Enhanced 2-Pack Blister, 6. 3. 2027: zatím jen Joseph Writer Anderson (17. 12. 2026). Do kalendáře až s nezávislým druhým zdrojem.",
   "Pokémon v Japonsku: Magma Heartbeat, Lightning Impact, Aurora Ripples údajně 21. 5. 2027 (PokeBeach, ScreenRant) – anglická vydání neoznámena, do kalendáře nepatří."
  ]
 }
